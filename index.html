@@ -1,0 +1,464 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Neural Odyssey</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- LOADER -->
+
+    <div id="intro-loader">
+
+        <div class="loader-content">
+
+            <h1>Neural Odyssey</h1>
+
+            <p id="loading-text">
+                Initializing AI Systems...
+            </p>
+
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CURSOR -->
+
+    <div class="cursor-glow"></div>
+
+    <!-- PARTICLES -->
+
+    <div id="particles-js"></div>
+
+    <!-- NEURAL CANVAS -->
+
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- FLOATING LABELS -->
+
+    <div class="floating-label label1">
+        AGI
+    </div>
+
+    <div class="floating-label label2">
+        NEURAL NETWORK
+    </div>
+
+    <div class="floating-label label3">
+        LLM
+    </div>
+
+    <div class="floating-label label4">
+        AI SYSTEM
+    </div>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1 id="typing-title"></h1>
+
+        <p>
+            Journey Through The Evolution of Artificial Intelligence
+        </p>
+
+        <input type="text"
+               id="searchInput"
+               placeholder="Search AI Timeline...">
+
+        <div class="filter-buttons">
+
+            <button class="active"
+                    data-filter="all">
+
+                All
+
+            </button>
+
+            <button data-filter="early">
+                Early AI
+            </button>
+
+            <button data-filter="ml">
+                Machine Learning
+            </button>
+
+            <button data-filter="dl">
+                Deep Learning
+            </button>
+
+            <button data-filter="genai">
+                Generative AI
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero-section">
+
+        <div class="hero-left">
+
+            <h2>
+                Futuristic AI Intelligence Experience
+            </h2>
+
+            <p>
+                Explore the evolution of Artificial Intelligence
+                through immersive visuals, neural systems,
+                AI conversations, voice commands,
+                and futuristic 3D interactions.
+            </p>
+
+            <button id="voiceBtn">
+                🎤 Activate Voice Assistant
+            </button>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="ai-brain">
+
+                <div class="brain-core"></div>
+
+                <span class="orbit orbit1"></span>
+                <span class="orbit orbit2"></span>
+                <span class="orbit orbit3"></span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- THREE JS -->
+
+    <section class="three-section">
+
+        <h2>
+            AI Core Visualization
+        </h2>
+
+        <div id="three-container"></div>
+
+    </section>
+
+    <!-- STATS -->
+
+    <section class="stats-section">
+
+        <div class="stat-card">
+
+            <h3>1950</h3>
+
+            <p>
+                AI Birth
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h3>2012</h3>
+
+            <p>
+                Deep Learning Revolution
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h3>2022</h3>
+
+            <p>
+                Generative AI Explosion
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h3>2030+</h3>
+
+            <p>
+                AGI Future
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- TIMELINE -->
+
+    <section class="timeline">
+
+        <!-- CARD -->
+
+        <div class="timeline-item early">
+
+            <div class="timeline-content"
+
+                 onclick="openModal(
+                 'Alan Turing & Turing Test',
+                 'Alan Turing introduced the Turing Test and laid the foundations of Artificial Intelligence.',
+                 'assets/images/alan-turing.png'
+                 )">
+
+                <img src="assets/images/alan-turing.png">
+
+                <span>1950</span>
+
+                <h2>
+                    Alan Turing & Turing Test
+                </h2>
+
+                <p>
+                    Beginning of intelligent machines.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="timeline-item early">
+
+            <div class="timeline-content"
+
+                 onclick="openModal(
+                 'Perceptron Invented',
+                 'The Perceptron became one of the earliest neural network architectures.',
+                 'assets/images/perceptron.png'
+                 )">
+
+                <img src="assets/images/perceptron.png">
+
+                <span>1958</span>
+
+                <h2>
+                    Perceptron Invented
+                </h2>
+
+                <p>
+                    Birth of neural networks.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="timeline-item ml">
+
+            <div class="timeline-content"
+
+                 onclick="openModal(
+                 'Expert Systems',
+                 'Expert Systems simulated human reasoning through logical rules.',
+                 'assets/images/expert-system.png'
+                 )">
+
+                <img src="assets/images/expert-system.png">
+
+                <span>1980</span>
+
+                <h2>
+                    Expert Systems
+                </h2>
+
+                <p>
+                    Rule-based intelligence systems.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="timeline-item dl">
+
+            <div class="timeline-content"
+
+                 onclick="openModal(
+                 'Deep Learning Revolution',
+                 'AlexNet transformed modern AI and computer vision.',
+                 'assets/images/deep-learning.png'
+                 )">
+
+                <img src="assets/images/deep-learning.png">
+
+                <span>2012</span>
+
+                <h2>
+                    Deep Learning Revolution
+                </h2>
+
+                <p>
+                    Neural networks changed everything.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="timeline-item genai">
+
+            <div class="timeline-content"
+
+                 onclick="openModal(
+                 'Generative AI',
+                 'Large Language Models transformed content generation and reasoning.',
+                 'assets/images/gpt.png'
+                 )">
+
+                <img src="assets/images/gpt.png">
+
+                <span>2022</span>
+
+                <h2>
+                    Generative AI Explosion
+                </h2>
+
+                <p>
+                    AI became conversational.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="timeline-item genai">
+
+            <div class="timeline-content"
+
+                 onclick="openModal(
+                 'Future of AI',
+                 'AGI and autonomous intelligence may redefine civilization.',
+                 'assets/images/future-ai.png'
+                 )">
+
+                <img src="assets/images/future-ai.png">
+
+                <span>2030+</span>
+
+                <h2>
+                    Future of AI
+                </h2>
+
+                <p>
+                    The next era of intelligence.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MODAL -->
+
+    <div class="modal"
+         id="modal">
+
+        <div class="modal-content">
+
+            <span class="close-btn"
+                  onclick="closeModal()">
+
+                &times;
+
+            </span>
+
+            <img id="modal-image">
+
+            <h2 id="modal-title"></h2>
+
+            <p id="modal-description"></p>
+
+        </div>
+
+    </div>
+
+    <!-- CHATBOT -->
+
+    <div class="chatbot-container">
+
+        <div class="chat-header">
+            Neural Assistant
+        </div>
+
+        <div class="chat-body"
+             id="chatBody">
+
+            <div class="bot-message">
+                Hello. Ask me anything about AI.
+            </div>
+
+        </div>
+
+        <div class="chat-input-area">
+
+            <input type="text"
+                   id="chatInput"
+                   placeholder="Ask about AI...">
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="config.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
